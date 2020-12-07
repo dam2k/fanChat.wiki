@@ -1,2 +1,2 @@
-Welcome to the fanChat wiki!
-FRP: [FRP](https://bit.ly/2TUQPF8)
+please ignore it... usefully only to me
+FRP: [FRP](https://www.tuxweb.it/temp/)
